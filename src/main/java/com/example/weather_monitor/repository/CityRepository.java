@@ -65,4 +65,10 @@ public class CityRepository {
                 .param("id", id)
                 .update();
     }
+
+    public List<City> findActive() {
+        return jdbc.sql("SELECT * FROM city WHERE active = true")
+                .query(City.class)
+                .list();
+    }
 }

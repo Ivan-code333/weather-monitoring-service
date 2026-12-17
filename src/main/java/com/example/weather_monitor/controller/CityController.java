@@ -44,6 +44,4 @@ public class CityController {
     public void delete(@PathVariable long id) {
         cityService.delete(id);
     }
-
-
 }

@@ -74,5 +74,13 @@ public class AlertRuleRepository {
                 .update();
     }
 
-
+    public List<AlertRule> findByCityId(long cityId) {
+        return jdbc.sql("""
+                        SELECT * FROM alert_rule
+                        WHERE city_id = :cityId
+                        """)
+                .param("cityId", cityId)
+                .query(AlertRule.class)
+                .list();
+    }
 }
