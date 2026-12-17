@@ -32,7 +32,7 @@ public class CityService {
     public City update(long id, CityRequest r) {
         City updated = cityRepository.update(id, r)
                 .orElseThrow(() -> new NotFoundException("Город с id " + id + " не найден"));
-        log.info("Изменён город с ID: {}", id);
+        log.info("Изменён город с id: {}", id);
         return updated;
     }
 
@@ -40,7 +40,7 @@ public class CityService {
         if (cityRepository.delete(id) == 0) {
             throw new NotFoundException("Город с id " + id + " не найден");
         }
-        log.info("Удалён город с ID: {}", id);
+        log.info("Удалён город с id: {}", id);
     }
 
 

@@ -4,7 +4,6 @@ import com.example.weather_monitor.dto.CityRequest;
 import com.example.weather_monitor.model.City;
 import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.stereotype.Repository;
-
 import java.util.List;
 import java.util.Optional;
 
