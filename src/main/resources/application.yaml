@@ -8,3 +8,7 @@ spring:
 
 server:
   port: ${SERVER_PORT:8080}
+
+weather:
+  api-url: ${WEATHER_API_URL:https://api.open-meteo.com}
+  fetch-interval: ${WEATHER_FETCH_INTERVAL:PT15M}
